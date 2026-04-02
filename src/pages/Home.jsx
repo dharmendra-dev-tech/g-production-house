@@ -45,7 +45,7 @@ export default function Home() {
         </h2>
 
         <p className="text-lg">
-          Film Production | Ads | Music Videos | OTT Content |Albums
+          Film Production | Ads | Music Videos | OTT Content | Albums
         </p>
       </div>
 
